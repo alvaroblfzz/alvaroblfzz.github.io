@@ -1,242 +1,207 @@
 <!doctype html>
-<html lang="es" data-tema="oscuro">
+<html lang="es">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Álvaro Berná, seguridad ofensiva y pentesting web</title>
-<meta name="description" content="Portfolio de Álvaro Berná: proyectos de ciberseguridad ofensiva, experiencia en sistemas y redes, formación, certificaciones y currículum en español e inglés.">
+<meta name="description" content="Portfolio de Álvaro Berná: hacking ético y pentesting web, proyecto Tenant 0, experiencia en sistemas y redes, formación y currículum en español e inglés.">
+<meta name="theme-color" content="#050506">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Álvaro Berná, seguridad ofensiva y pentesting web">
-<meta property="og:description" content="Proyectos, experiencia, formación y currículum en español e inglés.">
+<meta property="og:description" content="Hacking ético, proyectos, experiencia, formación y currículum en español e inglés.">
 <meta property="og:url" content="https://alvaroblfzz.github.io/">
-<meta property="og:image" content="https://alvaroblfzz.github.io/img/portada.png">
+<meta property="og:image" content="https://alvaroblfzz.github.io/img/portada-negra.png">
 <meta property="og:locale" content="es_ES">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://alvaroblfzz.github.io/">
 <link rel="icon" href="img/icono.svg" type="image/svg+xml">
-<script>try{var t=localStorage.getItem('tema');if(t==='claro'||t==='oscuro')document.documentElement.dataset.tema=t}catch(e){}</script>
-<link rel="stylesheet" href="estilos.css">
+<link rel="preload" href="fonts/montserrat-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.className='js'</script>
+<link rel="stylesheet" href="estilos.css?v=3">
 </head>
 <body>
 <a class="saltar" href="#contenido">Saltar al contenido</a>
-<header class="barra">
-  <div class="ancho barra-in">
-    <a class="marca" href="#inicio">Álvaro Berná</a>
-    <nav aria-label="Secciones">
-      <a href="#trayectoria">Trayectoria</a>
-      <a href="#proyecto">Proyecto</a>
-      <a href="#experiencia">Experiencia</a>
-      <a href="#competencias">Competencias</a>
-      <a href="#logros">Logros</a>
-      <a href="#formacion">Formación</a>
-      <a href="#contacto">Contacto</a>
-    </nav>
-    <button class="tema" type="button" aria-pressed="false">Tema claro</button>
-  </div>
-</header>
+
+<nav class="ruta" aria-label="Secciones">
+  <span class="ruta-linea" aria-hidden="true"><i></i></span>
+  <a href="#perfil">Perfil</a>
+  <a href="#metodo">Método</a>
+  <a href="#proyecto">Proyecto</a>
+  <a href="#trayectoria">Trayectoria</a>
+  <a href="#competencias">Competencias</a>
+  <a href="#logros">Logros</a>
+  <a href="#contacto">Contacto</a>
+</nav>
 
 <main id="contenido">
-<section class="hero ancho" id="inicio">
-  <div class="hero-texto">
-    <h1>Álvaro Berná</h1>
-    <p class="rol">Seguridad ofensiva y pentesting web</p>
-    <p class="intro">Vengo de los sistemas y las redes, y me oriento a la ciberseguridad ofensiva. Soy coautor de <a href="#proyecto">Tenant 0</a>, un laboratorio de pentesting que cualquiera puede descargar. En <a href="#experiencia">Ícaro Cloud</a> trabajé con servidores Linux, routers MikroTik y switches en un centro de datos.</p>
-    <div class="botones">
-      <a class="boton fuerte" href="cv/CV_Alvaro_Berna_ES.pdf" download>Descargar CV en español</a>
-      <a class="boton fuerte" href="cv/CV_Alvaro_Berna_EN.pdf" download lang="en">Download CV in English</a>
+<section class="hero" id="perfil">
+  <canvas class="red" aria-hidden="true"></canvas>
+  <div class="ancho hero-in">
+    <div class="hero-texto" data-evita>
+      <h1 aria-label="Álvaro Berná"><span aria-hidden="true" class="nombre">Álvaro Berná</span></h1>
+      <p class="rol">Seguridad ofensiva y pentesting web</p>
+      <p class="intro">Vengo de los sistemas y las redes, y me oriento al hacking ético. Soy coautor de <a href="#proyecto">Tenant 0</a>, un laboratorio de pentesting que cualquiera puede descargar, y en <a href="#icaro">Ícaro Cloud</a> trabajé con servidores Linux, routers MikroTik y switches en un centro de datos.</p>
+      <div class="botones">
+        <a class="boton fuerte" data-mira href="cv/CV_Alvaro_Berna_ES.pdf" download>Descargar CV en español</a>
+        <a class="boton" data-mira href="cv/CV_Alvaro_Berna_EN.pdf" download lang="en">Download CV in English</a>
+      </div>
+      <ul class="enlaces">
+        <li><a href="mailto:alvarooberna@gmail.com">alvarooberna@gmail.com</a></li>
+        <li><a href="https://www.linkedin.com/in/alvarobernalopez/">LinkedIn</a></li>
+        <li><a href="https://github.com/alvaroblfzz">GitHub</a></li>
+      </ul>
     </div>
-    <ul class="enlaces">
-      <li><a href="mailto:alvarooberna@gmail.com">alvarooberna@gmail.com</a></li>
-      <li><a href="https://www.linkedin.com/in/alvarobernalopez/">LinkedIn</a></li>
-      <li><a href="https://github.com/alvaroblfzz">GitHub</a></li>
-      <li>Orihuela, Alicante</li>
-    </ul>
+    <figure class="retrato" data-evita data-mira>
+      <img src="img/alvaro-berna.jpg" width="832" height="1040" alt="Retrato de Álvaro Berná con americana azul marino y camisa blanca">
+      <i class="barrido" aria-hidden="true"></i>
+    </figure>
   </div>
-  <img class="retrato" src="img/alvaro-berna.jpg" width="832" height="1040" alt="Retrato de Álvaro Berná con americana azul marino y camisa blanca">
+  <p class="escaneo ancho" role="status"></p>
+</section>
+
+<section class="ancho" id="metodo">
+  <h2>Método</h2>
+  <p class="entrada">Las cinco fases de un pentest y qué hago en cada una.</p>
+  <ol class="fases">
+    <li><button type="button" data-fase="0">Reconocimiento</button><div class="fase-texto"><p>Averiguar qué hay antes de tocar nada: hosts activos, puertos abiertos y servicios expuestos.</p><p class="con">Con Nmap y Kali Linux</p></div></li>
+    <li><button type="button" data-fase="1">Enumeración</button><div class="fase-texto"><p>Mirar cada servicio de cerca: versiones, rutas, usuarios y permisos. Mi base en redes y servidores ayuda mucho aquí.</p><p class="con">Con Nmap y Burp Suite</p></div></li>
+    <li><button type="button" data-fase="2">Explotación</button><div class="fase-texto"><p>Demostrar que el fallo es real, siempre dentro del alcance autorizado y con OWASP Top 10 como guía en web.</p><p class="con">Con Burp Suite, en retos CTF y laboratorios propios</p></div></li>
+    <li><button type="button" data-fase="3">Escalada</button><div class="fase-texto"><p>Comprobar hasta dónde se llega desde el primer acceso. En Tenant 0 diseñé ese recorrido: de una web al control del dominio.</p><p class="con">En <a href="#proyecto">Tenant 0</a></p></div></li>
+    <li><button type="button" data-fase="4">Informe</button><div class="fase-texto"><p>Explicar cada fallo junto con su solución, para que quien lo lea pueda corregirlo.</p><p class="con">En la documentación de <a href="#proyecto">Tenant 0</a></p></div></li>
+  </ol>
+</section>
+
+<section class="ancho" id="proyecto">
+  <h2>Tenant 0</h2>
+  <p class="entrada grande">Un ProLab de pentesting web y Active Directory que se monta en tu PC con un solo comando. Lo he hecho en equipo con <a href="https://www.linkedin.com/in/aleixpascual-ti/">Aleix Pascual</a>.</p>
+
+  <div class="mapa">
+    <div class="plano">
+      <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+        <g class="ramas"><path d="M44 46L32 13"/><path d="M44 46L40 13"/><path d="M44 46L48 13"/><path d="M44 46L56 13"/></g>
+        <g class="tramos"><path d="M6 76L24 76"/><path d="M24 76L44 46"/><path d="M44 46L62 70"/><path d="M62 70L79 40"/><path d="M79 40L94 20"/></g>
+      </svg>
+    </div>
+    <div class="ficha" aria-live="polite"></div>
+  </div>
+
+  <div class="dos">
+    <div>
+      <p>Reproduce la red de un proveedor de hosting ficticio que aloja a un banco, una aseguradora médica y una empresa industrial. Se ataca desde tu propia Kali, partiendo de una única IP, hasta controlar el dominio.</p>
+      <p>Las flags y las contraseñas cambian en cada despliegue, y cada técnica está relacionada con MITRE ATT&amp;CK y lleva su mitigación. Es vulnerable a propósito, funciona en redes virtuales aisladas y es solo para formación.</p>
+    </div>
+    <div>
+      <p class="aporte"><strong>Mi parte:</strong> el diseño del escenario y de los retos, las pruebas y la documentación.</p>
+      <p class="con">Vagrant, Ansible, VirtualBox o VMware, Windows Server 2025. Licencia MIT.</p>
+      <div class="botones">
+        <a class="boton fuerte" data-mira href="https://github.com/alvaroblfzz/tenant-0-prolab">Ver el código</a>
+        <a class="boton" data-mira href="https://github.com/alvaroblfzz/tenant-0-prolab/blob/main/docs/getting-started.es.md">Guía de instalación</a>
+      </div>
+      <p class="ver"><button type="button" data-img="img/tenant0-mapa.webp" data-alt="Mapa de red completo de Tenant 0">Ver el mapa completo</button><button type="button" data-img="img/tenant0-marcador.webp" data-alt="Marcador web de Tenant 0 donde se validan las flags">Ver el marcador</button></p>
+    </div>
+  </div>
+
+  <h3 class="sub" id="otros">Otros proyectos</h3>
+  <ul class="lista otros">
+    <li data-mira><b>Servidor DNS con Pi-hole</b><span>Resolución de nombres con filtrado de contenido.</span></li>
+    <li data-mira><b>Nube privada con Nextcloud</b><span>Servidor propio de almacenamiento en la nube.</span></li>
+    <li data-mira><b>Chatbot con APIs e IA</b><span>Proyectos basados en APIs e inteligencia artificial, entre ellos un chatbot.</span></li>
+    <li data-mira><b>Reconocimiento con Kali y Nmap</b><span>Práctica de descubrimiento de hosts y servicios en una red.</span></li>
+  </ul>
 </section>
 
 <section class="ancho" id="trayectoria">
   <h2>Trayectoria</h2>
-  <p class="entrada">Estudios, trabajo y ciberseguridad en una misma línea de tiempo. Pulsa cualquier etapa para ver el detalle.</p>
-  <div class="linea" role="list">
-    <div class="anios" aria-hidden="true"></div>
-    <div class="carril"><span class="carril-nombre">Estudios</span>
-      <a role="listitem" class="etapa" style="--d:8;--h:54" href="#eso"><b>ESO</b><span>2018 a 2022</span></a>
-      <a role="listitem" class="etapa" style="--d:56;--h:78" href="#bachillerato"><b>Bachillerato</b><span>2022 a 2024</span></a>
-      <a role="listitem" class="etapa curso" style="--d:92;--h:114" href="#asir"><b>ASIR</b><span>2025 a 2027</span></a>
-    </div>
-    <div class="carril"><span class="carril-nombre">Trabajo</span>
-      <a role="listitem" class="etapa corta" style="--d:100;--h:102" href="#icaro"><b>Ícaro Cloud</b><span>mayo y junio de 2026</span></a>
-    </div>
-    <div class="carril"><span class="carril-nombre">Seguridad</span>
-      <a role="listitem" class="etapa corta" style="--d:107;--h:108" href="#proyecto"><b>Tenant 0 y CTF de Secur0</b><span>diciembre de 2026</span></a>
-    </div>
+  <p class="entrada">Trabajo, estudios y ciberseguridad, desde 2018 hasta hoy.</p>
+  <div class="linea" aria-hidden="true">
+    <div class="anios"></div>
+    <div class="carril"><em>Estudios</em>
+      <i class="etapa" data-id="eso" style="--d:8;--h:54">ESO</i>
+      <i class="etapa" data-id="bachillerato" style="--d:56;--h:78">Bachillerato</i>
+      <i class="etapa" data-id="asir" style="--d:92;--h:114">ASIR</i></div>
+    <div class="carril"><em>Trabajo</em><i class="etapa corta" data-id="icaro" style="--d:100;--h:102"><b>Ícaro Cloud</b></i></div>
+    <div class="carril"><em>Seguridad</em><i class="etapa corta" data-id="seguridad" style="--d:107;--h:108"><b>Tenant 0 y CTF de Secur0</b></i></div>
   </div>
-</section>
 
-<section class="ancho" id="proyecto">
-  <h2>Proyecto destacado</h2>
-  <article class="ficha">
-    <header>
-      <h3>Tenant 0</h3>
-      <p>ProLab de pentesting web y Active Directory, hecho en equipo con <a href="https://www.linkedin.com/in/aleixpascual-ti/">Aleix Pascual</a>. Diciembre de 2026.</p>
-    </header>
-    <div class="ficha-cuerpo">
+  <div class="lista historial">
+    <article id="icaro" data-id="icaro" data-mira>
+      <p class="cuando">Mayo a junio de 2026</p>
       <div>
-        <p>Un solo comando levanta en tu PC la red de un proveedor de hosting ficticio, con tres clientes alojados (un banco, una aseguradora médica y una empresa industrial) y su dominio de Active Directory. Se ataca desde tu propia Kali, partiendo de una única IP, hasta controlar el dominio.</p>
-        <p class="aporte"><strong>Mi parte:</strong> el diseño del escenario y de los retos, las pruebas y la documentación.</p>
-        <p>Cada técnica está relacionada con MITRE ATT&amp;CK y lleva su medida de mitigación. Las flags y las contraseñas cambian en cada despliegue. Es vulnerable a propósito, funciona en redes virtuales aisladas y es solo para formación.</p>
-        <div class="botones">
-          <a class="boton fuerte" href="https://github.com/alvaroblfzz/tenant-0-prolab">Ver el código en GitHub</a>
-          <a class="boton" href="https://github.com/alvaroblfzz/tenant-0-prolab/blob/main/docs/getting-started.es.md">Leer la guía de instalación</a>
-        </div>
+        <h3>Técnico de sistemas y redes, en prácticas</h3>
+        <p class="donde">Ícaro Cloud, Alicante</p>
+        <ul>
+          <li>Configuración de routers MikroTik (RouterOS), segmentación de la red con VLANs y DHCP independiente por VLAN.</li>
+          <li>Configuración y mantenimiento de switches en CPD, y resolución de fallos de cableado, puertos y configuración.</li>
+          <li>Actualización y mantenimiento de servidores Linux, con control de acceso por usuarios, grupos y permisos.</li>
+          <li>Instalación de sistemas operativos, particionado de discos y mantenimiento de equipos.</li>
+          <li>Soporte a usuarios y diagnóstico de incidencias con análisis de logs y pruebas de conectividad.</li>
+        </ul>
       </div>
-      <dl class="datos">
-        <div><dt>Máquinas</dt><dd>8</dd></div>
-        <div><dt>Flags</dt><dd>13</dd></div>
-        <div><dt>Redes separadas</dt><dd>5</dd></div>
-        <div><dt>Montaje</dt><dd>Vagrant y Ansible</dd></div>
-        <div><dt>Hipervisor</dt><dd>VirtualBox o VMware</dd></div>
-        <div><dt>Dominio</dt><dd>Windows Server 2025</dd></div>
-        <div><dt>Licencia</dt><dd>MIT</dd></div>
-      </dl>
-    </div>
-    <div class="capturas">
-      <figure><button type="button" class="ampliar" aria-label="Ampliar el mapa de red de Tenant 0"><img src="img/tenant0-mapa.webp" width="2112" height="1702" loading="lazy" alt="Mapa de red de Tenant 0, con las zonas edge, DMZ, hosting, servidores y usuarios"></button><figcaption>Mapa de la red, con las máquinas de la versión ampliada en línea discontinua</figcaption></figure>
-      <figure><button type="button" class="ampliar" aria-label="Ampliar el marcador de Tenant 0"><img src="img/tenant0-marcador.webp" width="1600" height="1000" loading="lazy" alt="Marcador web de Tenant 0, con las 8 máquinas pendientes y el campo para enviar una flag"></button><figcaption>Marcador donde se validan las flags</figcaption></figure>
-    </div>
-  </article>
-
-  <h3 class="sub" id="otros">Otros proyectos</h3>
-  <dl class="otros">
-    <div><dt>Servidor DNS con Pi-hole</dt><dd>Resolución de nombres con filtrado de contenido.</dd></div>
-    <div><dt>Nube privada con Nextcloud</dt><dd>Servidor propio de almacenamiento en la nube.</dd></div>
-    <div><dt>Chatbot con APIs e IA</dt><dd>Proyectos basados en APIs e inteligencia artificial, entre ellos un chatbot.</dd></div>
-    <div><dt>Reconocimiento con Kali y Nmap</dt><dd>Práctica de descubrimiento de hosts y servicios en una red.</dd></div>
-  </dl>
-</section>
-
-<section class="ancho" id="experiencia">
-  <h2>Experiencia</h2>
-  <article class="fila" id="icaro">
-    <p class="cuando">Mayo a junio de 2026</p>
-    <div>
-      <h3>Técnico de sistemas y redes, en prácticas</h3>
-      <p class="donde">Ícaro Cloud, Alicante</p>
-      <ul>
-        <li>Configuración de routers MikroTik (RouterOS), segmentación de la red con VLANs y DHCP independiente por VLAN.</li>
-        <li>Configuración y mantenimiento de switches en CPD, y resolución de fallos de cableado, puertos y configuración.</li>
-        <li>Actualización y mantenimiento de servidores Linux, con control de acceso por usuarios, grupos y permisos.</li>
-        <li>Instalación de sistemas operativos, particionado de discos y mantenimiento de equipos.</li>
-        <li>Soporte a usuarios y diagnóstico de incidencias con análisis de logs y pruebas de conectividad.</li>
-      </ul>
-    </div>
-  </article>
-  <article class="fila">
-    <p class="cuando">Hostelería</p>
-    <div>
-      <h3>Camarero y atención al cliente</h3>
-      <p class="donde">Jakaro Bar, Murcia</p>
-      <p>Atención al público, gestión de pedidos y trabajo en equipo bajo presión. También he trabajado en barra de verano en Orihuela y Fortuna, y me formé en La Bocatería, en Orihuela.</p>
-    </div>
-  </article>
+    </article>
+    <article data-id="hosteleria" data-mira>
+      <p class="cuando">Hostelería</p>
+      <div>
+        <h3>Camarero y atención al cliente</h3>
+        <p class="donde">Jakaro Bar, Murcia</p>
+        <p>Atención al público, gestión de pedidos y trabajo en equipo bajo presión. También he trabajado en barra de verano en Orihuela y Fortuna, y me formé en La Bocatería, en Orihuela.</p>
+      </div>
+    </article>
+    <article id="asir" data-id="asir" data-mira>
+      <p class="cuando">Septiembre de 2025 a junio de 2027</p>
+      <div><h3>Grado Superior en Administración de Sistemas Informáticos en Red (ASIR)</h3><p class="donde">IES Las Espeñetas</p></div>
+    </article>
+    <article id="bachillerato" data-id="bachillerato" data-mira>
+      <p class="cuando">2022 a 2024</p>
+      <div><h3>Bachillerato</h3><p class="donde">IES Las Espeñetas</p></div>
+    </article>
+    <article id="eso" data-id="eso" data-mira>
+      <p class="cuando">2018 a 2022</p>
+      <div><h3>Educación Secundaria Obligatoria</h3><p class="donde">Nuestra Señora del Carmen</p></div>
+    </article>
+  </div>
 </section>
 
 <section class="ancho" id="competencias">
   <h2>Competencias</h2>
-  <div class="tabla">
-    <article class="comp">
-      <h3>Seguridad ofensiva</h3>
-      <div><p>Pentesting web con OWASP Top 10 como referencia, reconocimiento de red y retos CTF. Doy mis primeros pasos en la investigación de vulnerabilidades en programas VDP, siempre dentro del alcance autorizado.</p>
-      <p class="herr">Burp Suite, Nmap, Kali Linux, OWASP Top 10</p></div>
-      <p class="vese"><a href="#proyecto">Tenant 0</a><a href="#logros">Reto Hacking Navideño</a></p>
-    </article>
-    <article class="comp">
-      <h3>Redes</h3>
-      <div><p>Direccionamiento, segmentación con VLANs, routing y switching en centro de datos, y diagnóstico de conectividad.</p>
-      <p class="herr">MikroTik RouterOS, VLAN, DHCP, DNS, Pi-hole</p></div>
-      <p class="vese"><a href="#icaro">Ícaro Cloud</a></p>
-    </article>
-    <article class="comp">
-      <h3>Sistemas</h3>
-      <div><p>Instalación, actualización y mantenimiento de servidores y equipos, con gestión de usuarios y permisos.</p>
-      <p class="herr">Linux (Debian y Ubuntu), Windows Server, virtualización, Nextcloud</p></div>
-      <p class="vese"><a href="#icaro">Ícaro Cloud</a><a href="#proyecto">Tenant 0</a></p>
-    </article>
-    <article class="comp">
-      <h3>Programación</h3>
-      <div><p>Scripts y pequeñas aplicaciones de apoyo técnico.</p>
-      <p class="herr">Python, Bash, HTML, CSS</p></div>
-      <p class="vese"><a href="#otros">Otros proyectos</a></p>
-    </article>
-    <article class="comp">
-      <h3>Hardware y soporte</h3>
-      <div><p>Montaje, mantenimiento y diagnóstico de equipos, y atención directa a usuarios.</p></div>
-      <p class="vese"><a href="#icaro">Ícaro Cloud</a></p>
-    </article>
+  <p class="entrada">Pasa por encima de cada una para ver para qué la uso.</p>
+  <div class="grupos">
+    <article><h3>Seguridad ofensiva</h3><div><p class="fichas"><button type="button" data-uso="Interceptar y modificar peticiones en el pentesting web.">Burp Suite</button><button type="button" data-uso="Descubrir hosts, puertos y servicios de una red.">Nmap</button><button type="button" data-uso="Mi entorno para retos CTF y laboratorios.">Kali Linux</button><button type="button" data-uso="La guía con la que ordeno las pruebas de una web.">OWASP Top 10</button><button type="button" data-uso="Mis primeros pasos en investigación de vulnerabilidades, siempre dentro del alcance autorizado.">Programas VDP</button></p><p class="uso">Pentesting web, reconocimiento de red y retos CTF.</p></div></article>
+    <article><h3>Redes</h3><div><p class="fichas"><button type="button" data-uso="Configuración de routers en Ícaro Cloud.">MikroTik</button><button type="button" data-uso="Separar el tráfico de la red para ordenarla y protegerla.">VLAN</button><button type="button" data-uso="Un servicio independiente para cada VLAN.">DHCP</button><button type="button" data-uso="Configuración, mantenimiento y averías de switches en CPD.">Switching</button><button type="button" data-uso="Servidor DNS propio con filtrado de contenido.">DNS y Pi-hole</button></p><p class="uso">Direccionamiento, segmentación y diagnóstico de conectividad.</p></div></article>
+    <article><h3>Sistemas</h3><div><p class="fichas"><button type="button" data-uso="Actualización, mantenimiento y permisos en servidores Debian y Ubuntu.">Linux</button><button type="button" data-uso="Administración de sistemas Windows en red.">Windows Server</button><button type="button" data-uso="Laboratorios sobre VirtualBox y VMware.">Virtualización</button><button type="button" data-uso="Nube privada en un servidor propio.">Nextcloud</button></p><p class="uso">Instalación y mantenimiento de servidores y equipos.</p></div></article>
+    <article><h3>Programación</h3><div><p class="fichas"><button type="button" data-uso="Scripts y pequeñas aplicaciones de apoyo técnico.">Python</button><button type="button" data-uso="Automatizar tareas de administración en Linux.">Bash</button><button type="button" data-uso="Maquetación web.">HTML y CSS</button></p><p class="uso">Scripts y aplicaciones de apoyo técnico.</p></div></article>
+    <article><h3>Hardware y soporte</h3><div><p class="fichas"><button type="button" data-uso="Montaje, mantenimiento y diagnóstico de equipos.">Equipos</button><button type="button" data-uso="Resolución de incidencias y atención directa.">Usuarios</button></p><p class="uso">Montaje, diagnóstico y atención a usuarios.</p></div></article>
   </div>
 </section>
 
 <section class="ancho" id="logros">
   <h2>Logros y certificaciones</h2>
-  <div class="logros">
-    <article class="principal">
-      <h3>Reto Hacking Navideño</h3>
-      <p class="donde">Secur0, diciembre de 2026</p>
-      <p>CTF online de ciberseguridad ofensiva, celebrado el 21 y el 22 de diciembre. Certificado de participación con un reto resuelto.</p>
-      <p class="id">Credencial CTF3-0007</p>
+  <div class="lista historial">
+    <article data-id="seguridad" data-mira>
+      <p class="cuando">Diciembre de 2026</p>
+      <div><h3>Reto Hacking Navideño</h3><p class="donde">CTF online de ciberseguridad ofensiva, de Secur0</p><p>Certificado de participación con un reto resuelto. Credencial <span class="maq">CTF3-0007</span>.</p></div>
     </article>
-    <article>
-      <h3>Inglés B1 Preliminary (PET)</h3>
-      <p class="donde">Cambridge English</p>
-    </article>
-    <article>
-      <h3>Valenciano C1</h3>
-      <p class="donde">Generalitat Valenciana</p>
-    </article>
+    <article data-mira><p class="cuando">Inglés</p><div><h3>B1 Preliminary (PET)</h3><p class="donde">Cambridge English. Nivel actual, B2.</p></div></article>
+    <article data-mira><p class="cuando">Valenciano</p><div><h3>C1</h3><p class="donde">Generalitat Valenciana</p></div></article>
   </div>
-</section>
-
-<section class="ancho" id="formacion">
-  <h2>Formación</h2>
-  <article class="fila" id="asir">
-    <p class="cuando">Septiembre de 2025 a junio de 2027</p>
-    <div><h3>Grado Superior en Administración de Sistemas Informáticos en Red (ASIR)</h3><p class="donde">IES Las Espeñetas</p></div>
-  </article>
-  <article class="fila" id="bachillerato">
-    <p class="cuando">2022 a 2024</p>
-    <div><h3>Bachillerato</h3><p class="donde">IES Las Espeñetas</p></div>
-  </article>
-  <article class="fila" id="eso">
-    <p class="cuando">2018 a 2022</p>
-    <div><h3>Educación Secundaria Obligatoria</h3><p class="donde">Nuestra Señora del Carmen</p></div>
-  </article>
-  <article class="fila">
-    <p class="cuando">Idiomas</p>
-    <div><p>Español nativo, valenciano C1 e inglés B2.</p></div>
-  </article>
-  <article class="fila">
-    <p class="cuando">Otros datos</p>
-    <div><p>Permiso de conducir B.</p></div>
-  </article>
+  <p class="nota">Español nativo. Permiso de conducir B.</p>
 </section>
 </main>
 
-<footer id="contacto">
-  <div class="ancho">
-    <h2>Contacto</h2>
-    <p class="entrada">Escríbeme por correo o por LinkedIn.</p>
-    <p class="correo"><a href="mailto:alvarooberna@gmail.com">alvarooberna@gmail.com</a></p>
-    <div class="botones">
-      <a class="boton" href="https://www.linkedin.com/in/alvarobernalopez/">LinkedIn</a>
-      <a class="boton" href="https://github.com/alvaroblfzz">GitHub</a>
-      <a class="boton" href="cv/CV_Alvaro_Berna_ES.pdf" download>CV en español</a>
-      <a class="boton" href="cv/CV_Alvaro_Berna_EN.pdf" download lang="en">CV in English</a>
-    </div>
+<footer class="ancho" id="contacto">
+  <h2>Contacto</h2>
+  <p class="correo"><a data-mira href="mailto:alvarooberna@gmail.com">alvarooberna@gmail.com</a></p>
+  <div class="botones">
+    <button class="boton" data-mira type="button" data-copiar="alvarooberna@gmail.com">Copiar correo</button>
+    <a class="boton" data-mira href="https://www.linkedin.com/in/alvarobernalopez/">LinkedIn</a>
+    <a class="boton" data-mira href="https://github.com/alvaroblfzz">GitHub</a>
+    <a class="boton" data-mira href="cv/CV_Alvaro_Berna_ES.pdf" download>CV en español</a>
+    <a class="boton" data-mira href="cv/CV_Alvaro_Berna_EN.pdf" download lang="en">CV in English</a>
   </div>
+  <p class="nota">Orihuela, Alicante</p>
 </footer>
 
-<dialog class="visor" aria-label="Imagen ampliada"><button type="button" class="cerrar">Cerrar</button><img alt=""></dialog>
-<script src="web.js"></script>
+<div class="mira" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+<dialog class="visor" aria-label="Imagen ampliada"><button type="button">Cerrar</button><img alt=""></dialog>
+<script src="web.js?v=3"></script>
 </body>
 </html>

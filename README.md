@@ -8,10 +8,12 @@ Es una página estática, sin dependencias ni seguimiento:
 |---|---|
 | `index.html` | Todo el texto de la web |
 | `estilos.css` | Colores, tipografía y diseño |
-| `web.js` | Tema claro u oscuro, menú y ampliación de imágenes |
+| `web.js` | Red que se escanea con el cursor, punto de mira, mapa de Tenant 0 y demás reacciones |
 | `cv/` | Currículum en PDF |
 | `img/`, `fonts/` | Imágenes y tipografías |
 
 Para actualizar el currículum, sustituye los PDF de `cv/` manteniendo su nombre.
 
-Las tipografías Montserrat y Source Sans 3 se distribuyen con licencia SIL Open Font License 1.1. Las imágenes de Tenant 0 proceden de [su repositorio](https://github.com/alvaroblfzz/tenant-0-prolab), de Aleix Pascual y Álvaro Berná, con licencia MIT.
+Los servicios y las direcciones que aparecen al escanear la portada son decorativos.
+
+Las tipografías Montserrat, Source Sans 3 y JetBrains Mono se distribuyen con licencia SIL Open Font License 1.1. Las imágenes de Tenant 0 proceden de [su repositorio](https://github.com/alvaroblfzz/tenant-0-prolab), de Aleix Pascual y Álvaro Berná, con licencia MIT.
