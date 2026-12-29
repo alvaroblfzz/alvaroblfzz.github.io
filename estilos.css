@@ -128,10 +128,10 @@ h1{font-size:clamp(2.9rem,1.5rem + 5vw,5.2rem);letter-spacing:-.035em;line-heigh
 .historial div>p:not(.donde){max-width:42rem;margin-top:.5rem}
 .nota{border-top:1px solid var(--raya);padding-top:1.4rem}
 
-/* Línea de tiempo: 114 meses, de enero de 2018 a junio de 2027 */
-.linea{--meses:114;position:relative;margin-top:2.6rem;padding-left:6.5rem}
+/* Línea de tiempo: 22 meses, de septiembre de 2025 a junio de 2027 */
+.linea{--meses:22;position:relative;margin-top:2.6rem;padding-left:6.5rem}
 .anios{position:relative;height:2rem;font:400 .88rem var(--maq);color:var(--suave)}
-.anios span{position:absolute;left:calc(var(--m)/var(--meses)*100%);padding-left:.4rem;border-left:1px solid var(--raya);height:11.6rem;line-height:1}
+.anios span{position:absolute;left:calc(var(--m)/var(--meses)*100%);padding-left:.4rem;border-left:1px solid var(--raya);height:14.3rem;line-height:1}
 .carril{position:relative;height:2.6rem;margin-top:.5rem}
 .carril em{position:absolute;left:-6.5rem;top:.45rem;font-style:normal;color:var(--suave)}
 .etapa{position:absolute;top:0;height:2.6rem;left:calc(var(--d)/var(--meses)*100%);width:calc((var(--h) - var(--d))/var(--meses)*100%);font:600 1rem/2.5rem "Source Sans 3",sans-serif;background:#1c1c20;border-left:2px solid #6a6a74;padding-left:.7rem;white-space:nowrap;transition:background .15s,color .15s,border-color .15s;cursor:pointer}

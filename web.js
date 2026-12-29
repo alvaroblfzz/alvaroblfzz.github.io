@@ -186,17 +186,17 @@
   ver(MAQ[2]);
 
   /* ---------- Línea de tiempo enlazada con las filas ---------- */
-  for (var a = 2018; a <= 2027; a++) { var s = document.createElement('span'); s.style.setProperty('--m', (a - 2018) * 12); s.textContent = a; $('.anios').appendChild(s); }
+  ['sep 2025', 'ene 2026', 'may 2026', 'sep 2026', 'ene 2027', 'may 2027'].forEach(function (t, i) { var s = document.createElement('span'); s.style.setProperty('--m', i * 4); s.textContent = t; $('.anios').appendChild(s); });
   function marcarEtapa(id) { $$('.etapa').forEach(function (e) { e.classList.toggle('on', e.dataset.id === id); }); }
   $$('.historial article[data-id]').forEach(function (r) {
     r.addEventListener('pointerenter', function () { marcarEtapa(r.dataset.id); });
     r.addEventListener('pointerleave', function () { marcarEtapa(null); });
   });
   $$('.etapa').forEach(function (e) {
-    var id = e.dataset.id, fila = $('.historial article[data-id="' + id + '"]');
-    e.addEventListener('pointerenter', function () { marcarEtapa(id); if (id !== 'seguridad') apuntar(fila); });
+    var id = e.dataset.id, fila = $('#trayectoria article[data-id="' + id + '"]'), destino = fila || $(id === 'tenant0' ? '#proyecto' : '#logros');
+    e.addEventListener('pointerenter', function () { marcarEtapa(id); if (fila) apuntar(fila); });
     e.addEventListener('pointerleave', function () { marcarEtapa(null); });
-    e.addEventListener('click', function () { (id === 'seguridad' ? $('#proyecto') : fila).scrollIntoView({ block: id === 'seguridad' ? 'start' : 'center' }); });
+    e.addEventListener('click', function () { destino.scrollIntoView({ block: fila ? 'center' : 'start' }); });
   });
 
   /* ---------- Competencias ---------- */
