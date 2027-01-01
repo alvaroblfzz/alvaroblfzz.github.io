@@ -40,7 +40,7 @@
     <div class="hero-texto" data-evita>
       <h1 aria-label="Álvaro Berná"><span aria-hidden="true" class="nombre">Álvaro Berná</span></h1>
       <p class="rol">Seguridad ofensiva y pentesting web</p>
-      <p class="intro">Vengo de los sistemas y las redes, y me oriento al hacking ético. Soy coautor de <a href="#proyecto">Tenant 0</a>, un laboratorio de pentesting que cualquiera puede descargar, y de <a href="#websec-labs">websec-labs</a>, 28 webs vulnerables para practicar. En <a href="#icaro">Ícaro Cloud</a> trabajé con servidores Linux, routers MikroTik y switches en un centro de datos.</p>
+      <p class="intro">Perfil técnico en sistemas y redes, orientado a la seguridad ofensiva. Desarrollo laboratorios y herramientas de pentesting de código abierto: <a href="#proyecto">Tenant 0</a>, <a href="#websec-labs">websec-labs</a> y <a href="#umbral">Umbral</a>. Durante mis prácticas en <a href="#icaro">Ícaro Cloud</a> trabajé en un entorno de producción con servidores Linux, routers MikroTik y switches en un centro de datos.</p>
       <div class="botones">
         <a class="boton fuerte" data-mira href="cv/CV_Alvaro_Berna_ES.pdf" download>Descargar CV en español</a>
         <a class="boton" data-mira href="cv/CV_Alvaro_Berna_EN.pdf" download lang="en">Download CV in English</a>
@@ -63,7 +63,7 @@
   <h2>Método</h2>
   <p class="entrada">Las cinco fases de un pentest y qué hago en cada una.</p>
   <ol class="fases">
-    <li><button type="button" data-fase="0">Reconocimiento</button><div class="fase-texto"><p>Averiguar qué hay antes de tocar nada: hosts activos, puertos abiertos y servicios expuestos.</p><p class="con">Con Nmap y Kali Linux</p></div></li>
+    <li><button type="button" data-fase="0">Reconocimiento</button><div class="fase-texto"><p>Averiguar qué hay antes de tocar nada: hosts activos, puertos abiertos y servicios expuestos.</p><p class="con">Con Nmap, Kali Linux y <a href="#umbral">Umbral</a></p></div></li>
     <li><button type="button" data-fase="1">Enumeración</button><div class="fase-texto"><p>Mirar cada servicio de cerca: versiones, rutas, usuarios y permisos. Mi base en redes y servidores ayuda mucho aquí.</p><p class="con">Con Nmap y Burp Suite</p></div></li>
     <li><button type="button" data-fase="2">Explotación</button><div class="fase-texto"><p>Demostrar que el fallo es real, siempre dentro del alcance autorizado y con OWASP Top 10 como guía en web.</p><p class="con">Con Burp Suite, en retos CTF y laboratorios propios</p></div></li>
     <li><button type="button" data-fase="3">Escalada</button><div class="fase-texto"><p>Comprobar hasta dónde se llega desde el primer acceso. En Tenant 0 diseñé ese recorrido: de una web al control del dominio.</p><p class="con">En <a href="#proyecto">Tenant 0</a></p></div></li>
@@ -127,7 +127,7 @@
 
 <section class="ancho" id="umbral">
   <h2>Umbral</h2>
-  <p class="entrada grande">Una herramienta de terminal para el primer paso de un pentest. Le das la IP de una máquina y te dice por qué puerto empezar, por qué y con qué comando. Cuenta con <a href="https://www.linkedin.com/in/aleixpascual-ti/">Aleix Pascual</a> como colaborador.</p>
+  <p class="entrada grande">Una herramienta de terminal para el primer paso de un pentest. Le das la IP de una máquina y te dice por qué puerto empezar, por qué y con qué comando. Soy su autor, con <a href="https://www.linkedin.com/in/aleixpascual-ti/">Aleix Pascual</a> como coautor.</p>
 
   <div class="dos">
     <div>
@@ -135,7 +135,7 @@
       <p>No explota nada ni prueba contraseñas por fuerza bruta. Solo analiza las IP que tú has permitido antes, y trae una máquina de práctica en Docker para probarla sin riesgo.</p>
     </div>
     <div>
-      <p class="aporte"><strong>Mi parte:</strong> la idea, el diseño de la herramienta y sus límites de seguridad.</p>
+      <p class="aporte"><strong>Autor:</strong> Álvaro Berná.<br><strong>Coautor:</strong> Aleix Pascual.</p>
       <p class="con">Python sin librerías, Nmap, ffuf, Nuclei y Docker. Para Arch, Kali, Ubuntu y Debian. Licencia MIT.</p>
       <div class="botones">
         <a class="boton fuerte" data-mira href="https://github.com/alvaroblfzz/umbral">Ver el código</a>
