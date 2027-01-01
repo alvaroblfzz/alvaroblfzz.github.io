@@ -16,4 +16,4 @@ Para actualizar el currículum, sustituye los PDF de `cv/` manteniendo su nombre
 
 Los servicios y las direcciones que aparecen al escanear la portada son decorativos.
 
-Las tipografías Montserrat, Source Sans 3 y JetBrains Mono se distribuyen con licencia SIL Open Font License 1.1. Las imágenes de Tenant 0 proceden de [su repositorio](https://github.com/alvaroblfzz/tenant-0-prolab), de Aleix Pascual y Álvaro Berná, con licencia MIT.
+Las tipografías Montserrat, Source Sans 3 y JetBrains Mono se distribuyen con licencia SIL Open Font License 1.1. Las imágenes de Tenant 0 proceden de [su repositorio](https://github.com/alvaroblfzz/tenant-0-prolab), de Aleix Pascual y Álvaro Berná, con licencia MIT. Las de websec-labs proceden de [su repositorio](https://github.com/apascual-sec/websec-labs), de los mismos autores y con la misma licencia.

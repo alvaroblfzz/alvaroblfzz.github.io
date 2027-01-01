@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Álvaro Berná, seguridad ofensiva y pentesting web</title>
-<meta name="description" content="Portfolio de Álvaro Berná: hacking ético y pentesting web, proyecto Tenant 0, experiencia en sistemas y redes, formación y currículum en español e inglés.">
+<meta name="description" content="Portfolio de Álvaro Berná: hacking ético y pentesting web, proyectos Tenant 0 y websec-labs, experiencia en sistemas y redes, formación y currículum en español e inglés.">
 <meta name="theme-color" content="#050506">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Álvaro Berná, seguridad ofensiva y pentesting web">
@@ -26,7 +26,7 @@
   <span class="ruta-linea" aria-hidden="true"><i></i></span>
   <a href="#perfil">Perfil</a>
   <a href="#metodo">Método</a>
-  <a href="#proyecto">Proyecto</a>
+  <a href="#proyecto">Proyectos</a>
   <a href="#trayectoria">Trayectoria</a>
   <a href="#competencias">Competencias</a>
   <a href="#logros">Logros</a>
@@ -40,7 +40,7 @@
     <div class="hero-texto" data-evita>
       <h1 aria-label="Álvaro Berná"><span aria-hidden="true" class="nombre">Álvaro Berná</span></h1>
       <p class="rol">Seguridad ofensiva y pentesting web</p>
-      <p class="intro">Vengo de los sistemas y las redes, y me oriento al hacking ético. Soy coautor de <a href="#proyecto">Tenant 0</a>, un laboratorio de pentesting que cualquiera puede descargar, y en <a href="#icaro">Ícaro Cloud</a> trabajé con servidores Linux, routers MikroTik y switches en un centro de datos.</p>
+      <p class="intro">Vengo de los sistemas y las redes, y me oriento al hacking ético. Soy coautor de <a href="#proyecto">Tenant 0</a>, un laboratorio de pentesting que cualquiera puede descargar, y de <a href="#websec-labs">websec-labs</a>, 28 webs vulnerables para practicar. En <a href="#icaro">Ícaro Cloud</a> trabajé con servidores Linux, routers MikroTik y switches en un centro de datos.</p>
       <div class="botones">
         <a class="boton fuerte" data-mira href="cv/CV_Alvaro_Berna_ES.pdf" download>Descargar CV en español</a>
         <a class="boton" data-mira href="cv/CV_Alvaro_Berna_EN.pdf" download lang="en">Download CV in English</a>
@@ -101,13 +101,28 @@
     </div>
   </div>
 
-  <h3 class="sub" id="otros">Otros proyectos</h3>
-  <ul class="lista otros">
-    <li data-mira><b>Servidor DNS con Pi-hole</b><span>Resolución de nombres con filtrado de contenido.</span></li>
-    <li data-mira><b>Nube privada con Nextcloud</b><span>Servidor propio de almacenamiento en la nube.</span></li>
-    <li data-mira><b>Chatbot con APIs e IA</b><span>Proyectos basados en APIs e inteligencia artificial, entre ellos un chatbot.</span></li>
-    <li data-mira><b>Reconocimiento con Kali y Nmap</b><span>Práctica de descubrimiento de hosts y servicios en una red.</span></li>
-  </ul>
+</section>
+
+<section class="ancho" id="websec-labs">
+  <h2>websec-labs</h2>
+  <p class="entrada grande">28 webs vulnerables para aprender hacking web en tu propio PC, una por cada tipo de fallo. Es un proyecto en equipo con <a href="https://www.linkedin.com/in/aleixpascual-ti/">Aleix Pascual</a>.</p>
+
+  <div class="dos">
+    <div>
+      <p>Cada laboratorio es una aplicación completa, como una tienda, un club o una API, con un solo tipo de fallo escondido en sus funciones normales. Hay inyección SQL, XSS, CSRF, SSRF, JWT, subida de archivos, GraphQL, OAuth y muchos más.</p>
+      <p>En total son 289 retos con flag, de fácil a difícil, y cada web termina con uno final que encadena varias ideas. Un panel central guarda tu progreso y comprueba las flags. Puedes jugar en modo guiado, con pistas, o en caja negra, sin ayuda.</p>
+      <p>Las flags cambian en cada instalación. Es vulnerable a propósito, solo escucha en tu propio equipo y es solo para formación.</p>
+    </div>
+    <div>
+      <p class="aporte"><strong>Mi parte:</strong> el diseño del escenario y de los retos, poner las vulnerabilidades en las webs, las pruebas y la documentación.</p>
+      <p class="con">Docker Compose, con aplicaciones sobre todo en PHP. Licencia MIT.</p>
+      <div class="botones">
+        <a class="boton fuerte" data-mira href="https://github.com/alvaroblfzz/websec-labs">Ver el código</a>
+        <a class="boton" data-mira href="https://github.com/alvaroblfzz/websec-labs#quick-start">Guía de instalación</a>
+      </div>
+      <p class="ver"><button type="button" data-img="img/websec-panel.webp" data-alt="Panel de websec-labs con la lista de laboratorios y el progreso">Ver el panel</button><button type="button" data-img="img/websec-sqli.webp" data-alt="Thockwell, la tienda de teclados del laboratorio de inyección SQL">Ver un laboratorio</button></p>
+    </div>
+  </div>
 </section>
 
 <section class="ancho" id="trayectoria">
@@ -148,8 +163,8 @@
   <p class="entrada">Pasa por encima de cada una para ver para qué la uso.</p>
   <div class="grupos">
     <article><h3>Seguridad ofensiva</h3><div><p class="fichas"><button type="button" data-uso="Interceptar y modificar peticiones en el pentesting web.">Burp Suite</button><button type="button" data-uso="Descubrir hosts, puertos y servicios de una red.">Nmap</button><button type="button" data-uso="Mi entorno para retos CTF y laboratorios.">Kali Linux</button><button type="button" data-uso="La guía con la que ordeno las pruebas de una web.">OWASP Top 10</button><button type="button" data-uso="Mis primeros pasos en investigación de vulnerabilidades, siempre dentro del alcance autorizado.">Programas VDP</button></p><p class="uso">Pentesting web, reconocimiento de red y retos CTF.</p></div></article>
-    <article><h3>Redes</h3><div><p class="fichas"><button type="button" data-uso="Configuración de routers en Ícaro Cloud.">MikroTik</button><button type="button" data-uso="Separar el tráfico de la red para ordenarla y protegerla.">VLAN</button><button type="button" data-uso="Un servicio independiente para cada VLAN.">DHCP</button><button type="button" data-uso="Configuración, mantenimiento y averías de switches en CPD.">Switching</button><button type="button" data-uso="Servidor DNS propio con filtrado de contenido.">DNS y Pi-hole</button></p><p class="uso">Direccionamiento, segmentación y diagnóstico de conectividad.</p></div></article>
-    <article><h3>Sistemas</h3><div><p class="fichas"><button type="button" data-uso="Actualización, mantenimiento y permisos en servidores Debian y Ubuntu.">Linux</button><button type="button" data-uso="Administración de sistemas Windows en red.">Windows Server</button><button type="button" data-uso="Laboratorios sobre VirtualBox y VMware.">Virtualización</button><button type="button" data-uso="Nube privada en un servidor propio.">Nextcloud</button></p><p class="uso">Instalación y mantenimiento de servidores y equipos.</p></div></article>
+    <article><h3>Redes</h3><div><p class="fichas"><button type="button" data-uso="Configuración de routers en Ícaro Cloud.">MikroTik</button><button type="button" data-uso="Separar el tráfico de la red para ordenarla y protegerla.">VLAN</button><button type="button" data-uso="Un servicio independiente para cada VLAN.">DHCP</button><button type="button" data-uso="Configuración, mantenimiento y averías de switches en CPD.">Switching</button><button type="button" data-uso="Resolución de nombres en la red.">DNS</button></p><p class="uso">Direccionamiento, segmentación y diagnóstico de conectividad.</p></div></article>
+    <article><h3>Sistemas</h3><div><p class="fichas"><button type="button" data-uso="Actualización, mantenimiento y permisos en servidores Debian y Ubuntu.">Linux</button><button type="button" data-uso="Administración de sistemas Windows en red.">Windows Server</button><button type="button" data-uso="Laboratorios sobre VirtualBox y VMware.">Virtualización</button></p><p class="uso">Instalación y mantenimiento de servidores y equipos.</p></div></article>
     <article><h3>Programación</h3><div><p class="fichas"><button type="button" data-uso="Scripts y pequeñas aplicaciones de apoyo técnico.">Python</button><button type="button" data-uso="Automatizar tareas de administración en Linux.">Bash</button><button type="button" data-uso="Maquetación web.">HTML y CSS</button></p><p class="uso">Scripts y aplicaciones de apoyo técnico.</p></div></article>
     <article><h3>Hardware y soporte</h3><div><p class="fichas"><button type="button" data-uso="Montaje, mantenimiento y diagnóstico de equipos.">Equipos</button><button type="button" data-uso="Resolución de incidencias y atención directa.">Usuarios</button></p><p class="uso">Montaje, diagnóstico y atención a usuarios.</p></div></article>
   </div>
