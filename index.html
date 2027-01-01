@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Álvaro Berná, seguridad ofensiva y pentesting web</title>
-<meta name="description" content="Portfolio de Álvaro Berná: hacking ético y pentesting web, proyectos Tenant 0 y websec-labs, experiencia en sistemas y redes, formación y currículum en español e inglés.">
+<meta name="description" content="Portfolio de Álvaro Berná: hacking ético y pentesting web, proyectos Tenant 0, websec-labs y Umbral, experiencia en sistemas y redes, formación y currículum en español e inglés.">
 <meta name="theme-color" content="#050506">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Álvaro Berná, seguridad ofensiva y pentesting web">
@@ -125,6 +125,23 @@
   </div>
 </section>
 
+<section class="ancho" id="umbral">
+  <h2>Umbral</h2>
+  <p class="entrada grande">Una herramienta de terminal para el primer paso de un pentest. Le das la IP de una máquina y te dice por qué puerto empezar, por qué y con qué comando. Cuenta con <a href="https://www.linkedin.com/in/aleixpascual-ti/">Aleix Pascual</a> como colaborador.</p>
+
+  <div class="dos">
+    <div>
+      <p>Al empezar una máquina siempre se lanzan las mismas herramientas y luego toca leer varias salidas distintas. Umbral lanza Nmap, ffuf y Nuclei, junta los resultados y ordena los puertos por niveles, del más prometedor al menos interesante.</p>
+      <p>No explota nada ni prueba contraseñas por fuerza bruta. Solo analiza las IP que tú has permitido antes, y trae una máquina de práctica en Docker para probarla sin riesgo.</p>
+    </div>
+    <div>
+      <p class="aporte"><strong>Mi parte:</strong> la idea, el diseño de la herramienta y sus límites de seguridad.</p>
+      <p class="con">Python sin librerías, Nmap, ffuf, Nuclei y Docker. Para Arch, Kali, Ubuntu y Debian. Licencia MIT.</p>
+      <p class="ver"><button type="button" data-img="img/umbral-resultado.webp" data-alt="Resultado de Umbral en su máquina de práctica: cinco puertos ordenados y la recomendación de empezar por el 21">Ver un resultado real</button></p>
+    </div>
+  </div>
+</section>
+
 <section class="ancho" id="trayectoria">
   <h2>Trayectoria</h2>
   <p class="entrada">Formación, prácticas y proyectos de ciberseguridad, desde septiembre de 2025.</p>
@@ -134,6 +151,8 @@
     <div class="carril"><em>Prácticas</em><i class="etapa corta" data-id="icaro" style="--d:8;--h:10"><b>Ícaro Cloud</b></i></div>
     <div class="carril"><em>Retos</em><i class="etapa corta" data-id="seguridad" style="--d:15.65;--h:15.75"><b>Reto Hacking Navideño</b></i></div>
     <div class="carril"><em>Proyectos</em><i class="etapa corta" data-id="tenant0" style="--d:15;--h:16"><b>Tenant 0</b></i></div>
+    <div class="carril"><i class="etapa corta" data-id="websec-labs" style="--d:14.65;--h:16"><b>websec-labs</b></i></div>
+    <div class="carril"><i class="etapa corta" data-id="umbral" style="--d:15.9;--h:16"><b>Umbral</b></i></div>
   </div>
 
   <div class="lista historial">

@@ -193,7 +193,7 @@
     r.addEventListener('pointerleave', function () { marcarEtapa(null); });
   });
   $$('.etapa').forEach(function (e) {
-    var id = e.dataset.id, fila = $('#trayectoria article[data-id="' + id + '"]'), destino = fila || $(id === 'tenant0' ? '#proyecto' : '#logros');
+    var id = e.dataset.id, fila = $('#trayectoria article[data-id="' + id + '"]'), destino = fila || $({ tenant0: '#proyecto', 'websec-labs': '#websec-labs', umbral: '#umbral' }[id] || '#logros');
     e.addEventListener('pointerenter', function () { marcarEtapa(id); if (fila) apuntar(fila); });
     e.addEventListener('pointerleave', function () { marcarEtapa(null); });
     e.addEventListener('click', function () { destino.scrollIntoView({ block: fila ? 'center' : 'start' }); });
