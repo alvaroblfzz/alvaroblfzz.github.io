@@ -10,6 +10,7 @@ Es una página estática, sin dependencias ni seguimiento:
 | `estilos.css` | Colores, tipografía y diseño |
 | `web.js` | Red que se escanea con el cursor, punto de mira, mapa de Tenant 0 y demás reacciones |
 | `cv/` | Currículum en PDF |
+| `websec-labs/`, `umbral/` | Direcciones cortas de cada proyecto, con su imagen para redes |
 | `img/`, `fonts/` | Imágenes y tipografías |
 
 Para actualizar el currículum, sustituye los PDF de `cv/` manteniendo su nombre.
